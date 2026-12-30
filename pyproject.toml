@@ -1,0 +1,14 @@
+[project]
+name = "cnn_distilation_experiment"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "torchvision",
+    "matplotlib",
+    "numpy<2",
+    "pysr",
+    "torch-symbolic"
+]
+
+
