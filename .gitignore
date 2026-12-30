@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 MNIST/
 LLM_acceleration_SymTorch/
+sr_output/
+
